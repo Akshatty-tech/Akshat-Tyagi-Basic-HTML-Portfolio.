@@ -1,0 +1,54 @@
+
+<html>
+<head>
+    <title>My Portfolio</title>
+</head>
+<body style="background-color:;">
+    <div style="border: 2px solid black; padding: 10px;">
+
+        <div style="border-bottom: 1px solid black; padding-bottom: 10px; margin-bottom: 10px;">
+            
+            <div style="display: inline-block; vertical-align: top; margin-right: 20px;">
+                <div style="border: 1px solid black; padding: 5px; text-align: center; font-size: 14px; width: 100px;">
+                    Animesh Raj<br>Portfolio
+                </div>
+                <div style="border: 1px solid black; width: 100px; height: 100px; margin-top: 10px; text-align: center; line-height: 100px;">
+                <img src="C:\Main work\KIET\MAIN\AN_PHOTO.jpg" alt="AN_PHOTO.jpg" style="width: 300%; height: 300%; object-fit: cover;">
+                </div>
+            </div>
+            
+            <div style="display: inline-block; vertical-align: top;">
+                <h2>Name: Animesh Raj</h2>
+                <p>Branch: CSIT</p>
+                <p>Address: Muradnagar, Ghaziabad</p>
+                <p>I completed my schooling at Mount Carmel School (ICSE) and Presidium Rajnagar (CBSE).<br>I am also good at long jump and had the opportunity to compete at the zonal level. </p>
+            </div>
+
+        </div>
+
+        <div style="border-bottom: 1px solid black; padding-bottom: 10px; margin-bottom: 10px;">
+            <h2>Hobbies</h2>
+            <pre>
+<h3>Gaming(AR/VR) - ⭐⭐⭐⭐⭐</h3>
+            </pre>
+            <pre>
+<h3>Cricket-        ⭐⭐⭐⭐</h3>
+            </pre>
+            <pre>
+<h3>Videography-    ⭐⭐⭐</h3>
+            </pre>
+        </div>
+
+        <div style="padding-bottom: 10px;">
+            <h2>Contact me</h2>
+            <p><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+     alt="Instagram" style="height: 1em; width: auto; vertical-align: middle; margin-right: 5px;"><a href="https://www.instagram.com/animesh_22_07/"> INSTAGRAM</a>
+</p>
+            <p><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+       alt="LinkedIn" style="height: 1em; width: auto; vertical-align: middle; margin-right: 5px;"><a href="https://www.linkedin.com/in/animesh-raj-8a4ba2364/"> LINKEDIN</a></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
